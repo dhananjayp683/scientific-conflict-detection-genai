@@ -12,18 +12,18 @@
     "pair_id": "pair1",
     "strategy": "strategy2_few_shot_structured",
     "prediction": {
-      "conflicting_claim": "Paper A reports that adult human hippocampal neurogenesis is virtually absent, whereas Paper B reports robust neurogenesis persisting throughout adulthood and aging.",
+      "conflicting_claim": "Adult human hippocampal neurogenesis either persists throughout aging (Paper B) or drops to undetectable levels in adulthood (Paper A).",
       "conflict_type": "contradictory_results",
-      "explanation": "Paper A bases its conclusion on postmortem and postoperative samples showing few or no young neurons after early childhood, while Paper B uses unbiased stereology on short\u2011postmortem hippocampi and finds thousands of immature neurons across the lifespan. The two studies therefore present opposing empirical findings on the existence of adult neurogenesis. The disagreement is not merely methodological but results in directly conflicting conclusions about whether neurogenesis continues in adult humans."
+      "explanation": "Paper A reports that proliferating progenitors and young neurons sharply decline in the first year of life and are essentially absent in adults, based on postmortem and postoperative samples. In contrast, Paper B, using whole hippocampi with short postmortem intervals and unbiased stereology, finds thousands of immature neurons across the adult lifespan. The two studies thus present opposing conclusions about the existence of adult neurogenesis in humans."
     }
   },
   {
     "pair_id": "pair2",
     "strategy": "strategy1_zero_shot",
     "prediction": {
-      "conflicting_claim": "Coadministration of the tumor-penetrating peptide iRGD enhances intratumoral accumulation and therapeutic efficacy of doxorubicin in orthotopic prostate tumor models",
+      "conflicting_claim": "Paper A reports that coadministration of iRGD increases intratumoral doxorubicin accumulation and tumor inhibition, whereas Paper B reports no such enhancement.",
       "conflict_type": "replication_failure",
-      "explanation": "Paper A demonstrates that iRGD coadministration significantly increases doxorubicin delivery to tumors and improves tumor growth inhibition. In contrast, Paper B, a registered replication attempt, observed no statistically significant difference in drug accumulation or tumor weight between iRGD\u2011treated and control groups. The discrepancy reflects a failure to reproduce the original reported effect."
+      "explanation": "Paper A demonstrated that free iRGD improves drug delivery and therapeutic outcomes in mouse prostate tumor xenografts. Paper B performed an independent replication of the same model and found no statistically significant difference in drug accumulation or tumor weight between iRGD\u2011treated and control groups. This inability to reproduce the original effect constitutes a replication failure."
     }
   },
   {
@@ -50,7 +50,7 @@
     "prediction": {
       "conflicting_claim": "Fusobacterium nucleatum DNA is dramatically over\u2011abundant (\u2248415\u2011fold) in colorectal carcinoma tissue compared to matched normal tissue.",
       "conflict_type": "replication_failure",
-      "explanation": "Paper A reports a massive enrichment of F.\u202fnucleatum in tumor samples and links it to metastasis, based on RNA\u2011seq and qPCR of 99 paired specimens. Paper B, using the same qPCR assay on 40 matched pairs, found the bacterium undetectable in most tumors and observed no significant difference between tumor and normal tissue. The failure to reproduce the large effect size constitutes a replication failure."
+      "explanation": "Paper A reports a massive enrichment of F.\u202fnucleatum in tumor samples using RNA\u2011seq and qPCR across 99 patient pairs, linking it to metastasis. Paper B, using the same qPCR assay on 40 matched pairs, found the bacterium undetectable in most tumors and observed no significant difference between tumor and normal tissue. The failure to reproduce the large effect size constitutes a replication failure."
     }
   }
 ]
