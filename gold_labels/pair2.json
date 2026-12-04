@@ -5,13 +5,13 @@
     "title": "Coadministration of a tumor-penetrating peptide enhances the efficacy of cancer drugs",
     "author": "Sugahara et al.",
     "year": 2010,
-    "doi_or_url": "https://doi.org"
+    "doi_or_url": "https://europepmc.org/article/pmc/pmc2881692"
   },
   "paper_b": {
     "title": "Replication Study: Coadministration of a tumor-penetrating peptide enhances the efficacy of cancer drugs",
     "author": "Mantis et al.",
     "year": 2017,
-    "doi_or_url": "https://doi.org"
+    "doi_or_url": "https://elifesciences.org/articles/17584"
   },
   "conflicting_claim": "Co-administering the tumor-penetrating peptide iRGD with doxorubicin increases intratumoral drug accumulation and significantly reduces prostate tumor weight in mice.",
   "conflict_type": "replication_failure",
