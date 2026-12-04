@@ -1,0 +1,35 @@
+[
+  {
+    "pair_id": "pair1",
+    "paper_a": {
+      "title": "Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults",
+      "abstract": "New neurons continue to be generated in the subgranular zone of the dentate gyrus of the adult hippocampus in many mammals, where they are thought to contribute to learning and memory. However, the presence and extent of adult neurogenesis in the human hippocampus remain controversial. Here we investigate the generation of new neurons in the human dentate gyrus across the lifespan, from fetal development to old age, using postmortem and postoperative brain samples. We find that proliferating progenitors and young neurons in the dentate gyrus decline sharply during the first year of life and only a few isolated young neurons are observed by 7 and 13 years of age. In adult patients with epilepsy and in healthy adults (18 to 77 years of age), no young neurons were detected in the dentate gyrus. We conclude that recruitment of young neurons to the primate hippocampus decreases rapidly during the first years of life, and that neurogenesis in the dentate gyrus does not continue, or is extremely rare, in adult humans."
+    },
+    "paper_b": {
+      "title": "Human Hippocampal Neurogenesis Persists throughout Aging",
+      "abstract": "Whether adult human neurogenesis continues throughout life remains debated, with recent work suggesting it drops to undetectable levels in adults. We examined whole human hippocampi from 28 healthy individuals aged 14 to 79 years with short postmortem intervals and no neuropsychiatric disease or treatment. Using unbiased stereological methods, we found similar numbers of intermediate neural progenitors and thousands of immature neurons expressing doublecortin (DCX) and PSA-NCAM in the dentate gyrus across all ages. While older individuals showed reduced angiogenesis and neuroplasticity and a smaller quiescent progenitor pool, healthy older men and women without cognitive impairment preserve robust hippocampal neurogenesis throughout aging."
+    }
+  },
+  {
+    "pair_id": "pair2",
+    "paper_a": {
+      "title": "Coadministration of a tumor-penetrating peptide enhances the efficacy of cancer drugs",
+      "abstract": "Poor penetration of anticancer drugs into tumors can be an important factor limiting their efficacy. Here we show that a previously characterized tumor-penetrating peptide, iRGD, increased vascular and tissue permeability in a tumor-specific and neuropilin-1-dependent manner, allowing coadministered drugs to penetrate into extravascular tumor tissue. Importantly, this effect did not require the drugs to be chemically conjugated to the peptide. Systemic injection with iRGD improved the therapeutic index of drugs of various compositions, including a small molecule (doxorubicin), nanoparticles (nab-paclitaxel and doxorubicin liposomes), and a monoclonal antibody (trastuzumab). In orthotopic human prostate tumor xenografts in mice, coadministration of free iRGD significantly increased intratumoral doxorubicin accumulation and inhibited tumor growth compared with doxorubicin alone."
+    },
+    "paper_b": {
+      "title": "Replication Study: Coadministration of a tumor-penetrating peptide enhances the efficacy of cancer drugs",
+      "abstract": "In 2010, Sugahara and colleagues reported that coadministration of the tumor-penetrating peptide iRGD enhanced the permeability and therapeutic efficacy of coadministered cancer drugs, including doxorubicin, in mouse tumor models without requiring chemical conjugation. As part of the Reproducibility Project: Cancer Biology, we published a Registered Report detailing how we would attempt to replicate the key experiment testing coadministration of free iRGD with doxorubicin in mice bearing orthotopic 22Rv1 human prostate tumors. Here we report the results of this replication study. We found no statistically significant difference in intratumoral doxorubicin accumulation or final tumor weight between mice treated with doxorubicin plus iRGD and mice treated with doxorubicin plus vehicle control. Thus, we did not replicate the original finding that free iRGD enhances doxorubicin delivery and antitumor efficacy in this model."
+    }
+  },
+  {
+    "pair_id": "pair3",
+    "paper_a": {
+      "title": "Fusobacterium nucleatum infection is prevalent in human colorectal carcinoma",
+      "abstract": "Colorectal cancer is a leading cause of cancer mortality worldwide, yet the role of the gut microbiome in tumor progression remains incompletely understood. Using RNA-seq and quantitative real-time PCR (qPCR) on 99 colorectal carcinoma tumors and matched normal adjacent colon tissue samples, we identified a striking over-representation of Fusobacterium nucleatum sequences in tumors. Specifically, qPCR validation revealed a mean 415-fold over-abundance of Fusobacterium nucleatum DNA in colorectal tumor tissue compared to matched normal tissue (p = 2.5 x 10^-6). Furthermore, high Fusobacterium abundance correlated positively with lymph node metastasis, suggesting a potential role in colorectal tumorigenesis."
+    },
+    "paper_b": {
+      "title": "Replication Study: Fusobacterium nucleatum infection is prevalent in human colorectal carcinoma",
+      "abstract": "In 2012, Castellarin and colleagues reported a dramatic 415-fold over-abundance of Fusobacterium nucleatum DNA in human colorectal carcinoma tissue compared to matched adjacent normal tissue using quantitative PCR. As part of the Reproducibility Project: Cancer Biology, we attempted to replicate this finding across 40 matched colorectal tumor and normal tissue pairs using the same qPCR assay. Fusobacterium nucleatum was undetectable in 75% (30/40) of the tumor samples analyzed. Across the full cohort, we observed no statistically significant difference in Fusobacterium nucleatum abundance between tumor and matched normal tissues (Wilcoxon signed-rank test, p = 0.25), failing to reproduce the large effect size reported in the original study."
+    }
+  }
+]
