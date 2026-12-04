@@ -1,0 +1,22 @@
+json
+{
+  "pair_id": "patel-pair3",
+  "domain": "microbiology and oncology",
+  "paper_a": {
+    "title": "Fusobacterium nucleatum infection is prevalent in human colorectal carcinoma",
+    "author": "Castellarin et al.",
+    "year": 2012,
+    "doi_or_url": "https://doi.org"
+  },
+  "paper_b": {
+    "title": "Replication Study: Fusobacterium nucleatum infection is prevalent in human colorectal carcinoma",
+    "author": "Repass et al.",
+    "year": 2018,
+    "doi_or_url": "https://doi.org"
+  },
+  "conflicting_claim": "Fusobacterium nucleatum DNA is massively over-abundant (415-fold higher) in human colorectal carcinoma tissue compared to matched normal colon tissue.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Results and Figure 2: Quantitative real-time PCR (qPCR) across 99 colorectal tumor and matched normal tissue pairs showed a mean 415-fold over-abundance of Fusobacterium nucleatum DNA in tumor samples (p = 2.5 x 10^-6).",
+  "evidence_b": "Results and Figure 1: Replication qPCR analysis of 40 matched tumor-normal colorectal pairs detected Fusobacterium nucleatum in only 25% (10/40) of tumors, yielding a negligible, non-significant difference in bacterial abundance (Wilcoxon signed-rank test, p = 0.25).",
+  "explanation": "Paper A reports a dramatic 415-fold enrichment of Fusobacterium nucleatum in colorectal tumors compared to adjacent normal tissue, whereas Paper B detects the bacterium in only a quarter of tumor samples with an effect size close to zero and no statistically significant difference."
+}
