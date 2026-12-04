@@ -1,0 +1,22 @@
+json
+{
+  "pair_id": "lastname-pair2",
+  "domain": "cancer biology",
+  "paper_a": {
+    "title": "Coadministration of a tumor-penetrating peptide enhances the efficacy of cancer drugs",
+    "author": "Sugahara et al.",
+    "year": 2010,
+    "doi_or_url": "https://doi.org"
+  },
+  "paper_b": {
+    "title": "Replication Study: Coadministration of a tumor-penetrating peptide enhances the efficacy of cancer drugs",
+    "author": "Mantis et al.",
+    "year": 2017,
+    "doi_or_url": "https://doi.org"
+  },
+  "conflicting_claim": "Co-administering the tumor-penetrating peptide iRGD with doxorubicin increases intratumoral drug accumulation and significantly reduces prostate tumor weight in mice.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results and Figure 2C-D: Co-injection of free iRGD peptide with 1 mg/kg or 3 mg/kg doxorubicin increased drug penetration into orthotopic 22Rv1 human prostate tumors in mice and significantly inhibited tumor growth compared to doxorubicin alone.",
+  "evidence_b": "Results and Figures 1-2: Direct replication of the orthotopic 22Rv1 mouse xenograft protocol found no statistically significant difference in tumor doxorubicin accumulation (p = 0.72) or final tumor weight (p = 0.78) between iRGD + doxorubicin and PBS + doxorubicin groups.",
+  "explanation": "Paper A reports that co-administering iRGD enhances doxorubicin delivery into prostate xenograft tumors and reduces tumor burden, whereas Paper B fails to replicate both outcomes under the same experimental conditions, finding no statistically significant improvement in drug permeability or tumor inhibition."
+}
