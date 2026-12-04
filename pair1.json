@@ -1,0 +1,22 @@
+json
+{
+  "pair_id": "patel-pair1",
+  "domain": "neurobiology",
+  "paper_a": {
+    "title": "Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults",
+    "author": "Sorrells et al.",
+    "year": 2018,
+    "doi_or_url": "https://doi.org"
+  },
+  "paper_b": {
+    "title": "Human Hippocampal Neurogenesis Persists throughout Aging",
+    "author": "Boldrini et al.",
+    "year": 2018,
+    "doi_or_url": "https://doi.org"
+  },
+  "conflicting_claim": "New neuron generation (neurogenesis) in the human dentate gyrus persists throughout healthy adulthood and aging.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Results and Figures 1-3: Proliferating progenitors and young DCX+PSA-NCAM+ neurons decline sharply after infancy, with zero immature neurons detected in adult samples (ages 18-77) fixed in formalin/PFA with postmortem intervals up to 48 hours.",
+  "evidence_b": "Results and Figures 1-3: Stereological quantification of whole autopsied hippocampi (ages 14-79, postmortem interval <= 26 hours) reveals thousands of intermediate neural progenitors and immature DCX+PSA-NCAM+ neurons persisting across all age groups.",
+  "explanation": "Paper A concludes that adult human hippocampal neurogenesis ceases in adulthood after finding no immature neuron markers in adult postmortem tissue, whereas Paper B reports thousands of newly generated neurons across all adult ages. This disagreement stems from methodological differences in postmortem delay times, tissue fixation duration, and whole-hippocampus stereological counting versus 2D section sampling."
+}
