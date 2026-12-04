@@ -1,0 +1,56 @@
+[
+  {
+    "pair_id": "pair1",
+    "strategy": "strategy1_zero_shot",
+    "prediction": {
+      "conflicting_claim": "Paper A asserts that adult human hippocampal neurogenesis is absent or extremely rare, whereas Paper B reports robust neurogenesis persisting throughout adulthood and aging.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Paper A examined postmortem and postoperative dentate gyrus samples and detected virtually no young neurons in individuals older than childhood. In contrast, Paper B analyzed whole hippocampi with short postmortem intervals and identified abundant intermediate progenitors and immature neurons across ages. The two studies therefore present opposing conclusions about the existence of adult hippocampal neurogenesis."
+    }
+  },
+  {
+    "pair_id": "pair1",
+    "strategy": "strategy2_few_shot_structured",
+    "prediction": {
+      "conflicting_claim": "Paper A reports that adult human hippocampal neurogenesis is virtually absent, whereas Paper B reports robust neurogenesis persisting throughout adulthood and aging.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Paper A bases its conclusion on postmortem and postoperative samples showing few or no young neurons after early childhood, while Paper B uses unbiased stereology on short\u2011postmortem hippocampi and finds thousands of immature neurons across the lifespan. The two studies therefore present opposing empirical findings on the existence of adult neurogenesis. The disagreement is not merely methodological but results in directly conflicting conclusions about whether neurogenesis continues in adult humans."
+    }
+  },
+  {
+    "pair_id": "pair2",
+    "strategy": "strategy1_zero_shot",
+    "prediction": {
+      "conflicting_claim": "Coadministration of the tumor-penetrating peptide iRGD enhances intratumoral accumulation and therapeutic efficacy of doxorubicin in orthotopic prostate tumor models",
+      "conflict_type": "replication_failure",
+      "explanation": "Paper A demonstrates that iRGD coadministration significantly increases doxorubicin delivery to tumors and improves tumor growth inhibition. In contrast, Paper B, a registered replication attempt, observed no statistically significant difference in drug accumulation or tumor weight between iRGD\u2011treated and control groups. The discrepancy reflects a failure to reproduce the original reported effect."
+    }
+  },
+  {
+    "pair_id": "pair2",
+    "strategy": "strategy2_few_shot_structured",
+    "prediction": {
+      "conflicting_claim": "Coadministration of the tumor\u2011penetrating peptide iRGD enhances intratumoral accumulation and therapeutic efficacy of doxorubicin in orthotopic prostate cancer xenografts.",
+      "conflict_type": "replication_failure",
+      "explanation": "Paper A presents experimental data showing that free iRGD markedly increases doxorubicin delivery to tumors and improves tumor growth inhibition in mice. Paper B, following a pre\u2011registered replication protocol, observed no significant difference in drug accumulation or tumor weight between iRGD\u2011treated and control groups. The failure of the second study to reproduce the key efficacy findings constitutes a replication failure."
+    }
+  },
+  {
+    "pair_id": "pair3",
+    "strategy": "strategy1_zero_shot",
+    "prediction": {
+      "conflicting_claim": "Fusobacterium nucleatum is dramatically over-abundant in colorectal tumor tissue compared to adjacent normal tissue",
+      "conflict_type": "replication_failure",
+      "explanation": "Paper A reported a mean 415\u2011fold increase of Fusobacterium nucleatum DNA in tumors versus matched normal tissue and linked it to metastasis. Paper B, using the same qPCR assay on a new cohort, detected the bacterium in only 25% of tumors and found no statistically significant difference between tumor and normal samples. The failure to reproduce the large effect size constitutes a replication failure."
+    }
+  },
+  {
+    "pair_id": "pair3",
+    "strategy": "strategy2_few_shot_structured",
+    "prediction": {
+      "conflicting_claim": "Fusobacterium nucleatum DNA is dramatically over\u2011abundant (\u2248415\u2011fold) in colorectal carcinoma tissue compared to matched normal tissue.",
+      "conflict_type": "replication_failure",
+      "explanation": "Paper A reports a massive enrichment of F.\u202fnucleatum in tumor samples and links it to metastasis, based on RNA\u2011seq and qPCR of 99 paired specimens. Paper B, using the same qPCR assay on 40 matched pairs, found the bacterium undetectable in most tumors and observed no significant difference between tumor and normal tissue. The failure to reproduce the large effect size constitutes a replication failure."
+    }
+  }
+]

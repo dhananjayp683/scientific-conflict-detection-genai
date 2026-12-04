@@ -11,7 +11,7 @@ if not API_KEY:
     raise ValueError("Missing GROQ_API_KEY in environment or .env file.")
 
 client = Groq(api_key=API_KEY)
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 
 CONFLICT_CATEGORIES = """
 - contradictory_results: The studies report opposing findings for the same question.

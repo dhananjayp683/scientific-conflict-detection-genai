@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Fusobacterium nucleatum DNA is dramatically over\u2011abundant (\u2248415\u2011fold) in colorectal carcinoma tissue compared to matched normal tissue.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A reports a massive enrichment of F.\u202fnucleatum in tumor samples and links it to metastasis, based on RNA\u2011seq and qPCR of 99 paired specimens. Paper B, using the same qPCR assay on 40 matched pairs, found the bacterium undetectable in most tumors and observed no significant difference between tumor and normal tissue. The failure to reproduce the large effect size constitutes a replication failure."
+}

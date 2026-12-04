@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A reports that adult human hippocampal neurogenesis is virtually absent, whereas Paper B reports robust neurogenesis persisting throughout adulthood and aging.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A bases its conclusion on postmortem and postoperative samples showing few or no young neurons after early childhood, while Paper B uses unbiased stereology on short\u2011postmortem hippocampi and finds thousands of immature neurons across the lifespan. The two studies therefore present opposing empirical findings on the existence of adult neurogenesis. The disagreement is not merely methodological but results in directly conflicting conclusions about whether neurogenesis continues in adult humans."
+}

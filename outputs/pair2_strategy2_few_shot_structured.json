@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Coadministration of the tumor\u2011penetrating peptide iRGD enhances intratumoral accumulation and therapeutic efficacy of doxorubicin in orthotopic prostate cancer xenografts.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A presents experimental data showing that free iRGD markedly increases doxorubicin delivery to tumors and improves tumor growth inhibition in mice. Paper B, following a pre\u2011registered replication protocol, observed no significant difference in drug accumulation or tumor weight between iRGD\u2011treated and control groups. The failure of the second study to reproduce the key efficacy findings constitutes a replication failure."
+}

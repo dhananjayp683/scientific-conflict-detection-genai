@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A asserts that adult human hippocampal neurogenesis is absent or extremely rare, whereas Paper B reports robust neurogenesis persisting throughout adulthood and aging.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A examined postmortem and postoperative dentate gyrus samples and detected virtually no young neurons in individuals older than childhood. In contrast, Paper B analyzed whole hippocampi with short postmortem intervals and identified abundant intermediate progenitors and immature neurons across ages. The two studies therefore present opposing conclusions about the existence of adult hippocampal neurogenesis."
+}

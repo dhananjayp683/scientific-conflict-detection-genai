@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Coadministration of the tumor-penetrating peptide iRGD enhances intratumoral accumulation and therapeutic efficacy of doxorubicin in orthotopic prostate tumor models",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A demonstrates that iRGD coadministration significantly increases doxorubicin delivery to tumors and improves tumor growth inhibition. In contrast, Paper B, a registered replication attempt, observed no statistically significant difference in drug accumulation or tumor weight between iRGD\u2011treated and control groups. The discrepancy reflects a failure to reproduce the original reported effect."
+}
